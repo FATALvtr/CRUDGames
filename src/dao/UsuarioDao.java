@@ -59,9 +59,6 @@ public class UsuarioDao {
                 usuarioArray.add(u);
             }
             
-            JOptionPane.showMessageDialog(null, "Lista DAO funcionou");    
-            
-            
         } catch (Exception e) {
             JOptionPane.showMessageDialog(null,"Erro Listar DAO");
             throw new RuntimeException(e);

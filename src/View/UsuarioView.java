@@ -303,6 +303,16 @@ public class UsuarioView extends javax.swing.JFrame {
         UsuarioModel u = new UsuarioModel();
 
         try {
+            
+            //Verifica se campos não estão vazios
+            if (txfNome.getText().trim().isEmpty()
+                    || txfPreco.getText().trim().isEmpty()) {
+
+                JOptionPane.showMessageDialog(null, "Preencha todos os campos!");
+
+                return;
+            }
+            
             u.setNomeGame(txfNome.getText());
             u.setPlataforma(jcbPlataforma.getSelectedItem().toString());
             u.setPreco(Double.parseDouble(txfPreco.getText()));
